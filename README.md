@@ -57,7 +57,7 @@ with `l = 10 m` and `g = 9.81 m/s²`.
 
 The complete simulation results, plots, controller analysis, and answers to all tasks are presented in the project report.
 
-**[View the full report (report.pdf)](report.pdf)**
+**[View the full report (report.pdf)](Report.pdf)**
 
 ## Setup and Execution
 
